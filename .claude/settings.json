@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./.venv/Scripts/python.exe -m pytest tests/test_teams.py -q)",
+      "Bash(./.venv/Scripts/python.exe -m pytest \"tests/test_teams.py::test_member_activity_merges_and_filters\" \"tests/test_teams.py::test_notes_no_edit_or_delete_routes\" -q)",
+      "Bash(rm -f _d.json)",
+      "Bash(./.venv/Scripts/python.exe -m pytest tests/test_teams.py -q -p no:cacheprovider)",
+      "Bash(echo \"rc=$?\")",
+      "Bash(rm -f _smoke_tem.py _smoke_tem.json _tb.txt _all.txt _q.py _q.json _qerr.txt _d.py _d.json _pt.txt _smerr.txt)",
+      "Bash(ls _*.py _*.json _*.txt)",
+      "Bash(./.venv/Scripts/python.exe -m pytest tests/test_assessments.py -q)",
+      "Bash(./.venv/Scripts/python.exe _smoke_e.py)",
+      "Bash(./.venv/Scripts/python.exe -c \"print\\(open\\('_smoke_e_result.json',encoding='utf-8'\\).read\\(\\)\\)\")",
+      "Bash(./.venv/Scripts/python.exe -c ' *)",
+      "Bash(echo \"exitcode=$?\")",
+      "Bash(./.venv/Scripts/python.exe -m pytest tests/test_documents.py -q)",
+      "Bash(rm -f _smoke_f.py _smoke_f_out.txt)",
+      "Bash(cat)",
+      "Bash(./.venv/Scripts/python.exe _d.py)",
+      "Bash(rm -f _d.py _d.txt)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "{ echo '=== instruction/NOTE.md (project rules — follow before answering) ==='; cat instruction/NOTE.md; } 2>/dev/null || true",
+            "shell": "bash",
+            "statusMessage": "Loading project NOTE.md"
+          }
+        ]
+      }
+    ]
+  }
+}

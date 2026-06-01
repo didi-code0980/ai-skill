@@ -1,0 +1,48 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: Mock Mode
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e10]:
+        - img [ref=e12]
+        - generic [ref=e14]: Skill Matrix
+      - generic [ref=e15]:
+        - generic [ref=e18]: SKILL INTELLIGENCE PLATFORM
+        - heading "See, develop, and deploy your people's skills" [level=2] [ref=e19]:
+          - text: See, develop, and
+          - text: deploy your people's skills
+        - paragraph [ref=e20]: One platform for employees, managers, and admins — with AI that accelerates the work without replacing the judgment.
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: 50+
+            - generic [ref=e24]: Skillsets tracked
+          - generic [ref=e25]:
+            - generic [ref=e26]: "12"
+            - generic [ref=e27]: AI features
+          - generic [ref=e28]:
+            - generic [ref=e29]: "3"
+            - generic [ref=e30]: Access roles
+        - generic [ref=e36]: palette
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - heading "Welcome back" [level=1] [ref=e40]
+        - paragraph [ref=e41]: Sign in to your workspace
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: Email
+          - textbox "name@company.vn" [ref=e45]: demo@skillmatrix.local
+        - generic [ref=e46]:
+          - generic [ref=e47]: Password
+          - generic [ref=e48]:
+            - textbox "Enter your password" [ref=e49]: password123
+            - button [ref=e50] [cursor=pointer]:
+              - img [ref=e51]
+        - generic [ref=e54]:
+          - generic [ref=e55] [cursor=pointer]:
+            - checkbox "Remember me" [ref=e56]
+            - text: Remember me
+          - button "Forgot password?" [ref=e57] [cursor=pointer]
+        - alert [ref=e63]: "email: value is not a valid email address: The part after the @-sign is a special-use or reserved name that cannot be used with email."
+        - button "Sign in" [ref=e58] [cursor=pointer]:
+          - generic [ref=e64]: Sign in
+          - img [ref=e65]
+      - paragraph [ref=e62]: © 2026 Skill Matrix · v0.24

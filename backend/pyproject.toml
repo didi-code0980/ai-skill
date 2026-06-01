@@ -1,0 +1,49 @@
+[project]
+name = "skill-matrix-api"
+version = "1.0.0"
+description = "Skill Matrix API — FastAPI backend (TiDB Cloud / MySQL)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sqlalchemy>=2.0",
+    "alembic",
+    "pymysql",
+    "cryptography",
+    "pydantic>=2",
+    "pydantic-settings",
+    "python-multipart",
+    "pyjwt",
+    "passlib[bcrypt]",
+    "anthropic",
+    "openpyxl",
+    "pypdf",
+    "reportlab",
+    "apscheduler",
+    "cachetools",
+    "boto3",
+    "email-validator",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+    "pytest-asyncio",
+]
+
+[project.scripts]
+# `seed` console entry point -> python -m app.seed
+seed = "app.seed:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

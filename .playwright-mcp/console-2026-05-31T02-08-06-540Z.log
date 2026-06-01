@@ -1,0 +1,19 @@
+[   21213ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4001/node_modules/.vite/deps/chunk-MLKVGRKF.js?v=9cf88ede:21606
+[   21392ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:4001/login:0
+[   21461ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4001/favicon.ico:0
+[  322269ms] [ERROR] Failed to load resource: the server responded with a status of 422 (Unprocessable Content) @ http://localhost:4001/api/auth/login:0
+[ 1433080ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:4001/@vite/client:963
+[ 1434961ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4001/node_modules/.vite/deps/chunk-MLKVGRKF.js?v=9cf88ede:21606
+[ 1435111ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:4001/login:0
+[ 7422862ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4001/@fs/D:/TMA/vibe%20code/SKL/frontend/src/app/components/Skills.tsx?t=1780200709146:0
+[ 7422863ms] [ERROR] [vite] Failed to reload /@fs/D:\TMA\vibe code\SKL\frontend\src\app\components\Skills.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:4001/@vite/client:881
+[ 7427007ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4001/@fs/D:/TMA/vibe%20code/SKL/frontend/src/app/components/Skills.tsx?t=1780200713503:0
+[ 7427007ms] [ERROR] [vite] Failed to reload /@fs/D:\TMA\vibe code\SKL\frontend\src\app\components\Skills.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:4001/@vite/client:881
+[ 7432655ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4001/@fs/D:/TMA/vibe%20code/SKL/frontend/src/app/components/Skills.tsx?t=1780200719156:0
+[ 7432656ms] [ERROR] [vite] Failed to reload /@fs/D:\TMA\vibe code\SKL\frontend\src\app\components\Skills.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:4001/@vite/client:881
+[ 7441225ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:4001/@fs/D:/TMA/vibe%20code/SKL/frontend/src/app/components/Skills.tsx?t=1780200727731:0
+[ 7441225ms] [ERROR] [vite] Failed to reload /@fs/D:\TMA\vibe code\SKL\frontend\src\app\components\Skills.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:4001/@vite/client:881
+[ 8894085ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:4001/@vite/client:963
+[ 8894167ms] [ERROR] WebSocket connection to 'ws://localhost:4001/' failed: Error in connection establishment: net::ERR_NETWORK_IO_SUSPENDED @ http://localhost:4001/@vite/client:1034
+[25690872ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4001/node_modules/.vite/deps/chunk-MLKVGRKF.js?v=9cf88ede:21606
+[25691034ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:4001/login:0

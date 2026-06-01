@@ -1,0 +1,26 @@
+# --- Runtime ---
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+alembic
+pymysql                       # MySQL driver (TiDB-compatible)
+cryptography                  # required by PyMySQL for TiDB SSL
+pydantic>=2
+pydantic-settings
+python-multipart              # file uploads (avatars, documents)
+pyjwt                         # JWT encode/decode
+passlib[bcrypt]               # bcrypt password hashing
+bcrypt==4.0.1                 # pin: passlib 1.7.4 breaks on bcrypt>=4.1 (removed __about__)
+anthropic                     # Claude API client (AI features)
+openpyxl                      # Excel .xlsx import/export
+pypdf                         # PDF text extraction (AI-04)
+reportlab                     # PDF export (profile PDF)
+apscheduler                   # scheduled jobs (reminders, risk alerts)
+cachetools                    # in-memory TTL cache (AI-05 sessions)
+boto3                         # Cloudflare R2 (S3-compatible) client for static media
+email-validator               # EmailStr validation
+
+# --- Dev / test ---
+pytest
+httpx                         # TestClient transport
+pytest-asyncio
